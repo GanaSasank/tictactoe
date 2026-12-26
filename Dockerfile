@@ -1,5 +1,5 @@
-# Use official OpenJDK 17 image
-FROM openjdk:17-jdk-slim
+# Use the Eclipse Temurin Java 25 LTS image
+FROM eclipse-temurin:25-jdk
 
 # Set working directory
 WORKDIR /app

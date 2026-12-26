@@ -23,7 +23,7 @@ A **real-time, server-authoritative multiplayer Tic Tac Toe game** built with **
 
 ## **Tech Stack**
 
-- **Backend:** Java 17, Spring Boot, WebSocket  
+- **Backend:** Java 25, Spring Boot, WebSocket  
 - **Frontend:** HTML, CSS, JavaScript  
 - **Build & Deployment:** Maven, Docker  
 - **Hosting:** Render.com  
@@ -47,7 +47,7 @@ A **real-time, server-authoritative multiplayer Tic Tac Toe game** built with **
 
 **Requirements:**
 
-- Java 17
+- Java 25
 - Maven
 - Docker containerized deployment
 
